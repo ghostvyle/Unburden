@@ -115,7 +115,7 @@ Unburden follows a **three-layer architecture**:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-org/Unburden.git
+git clone https://github.com/ghostvyle/Unburden.git
 cd Unburden
 ```
 
@@ -208,14 +208,13 @@ Unburden/
 │       ├── src/                # React components
 │       ├── package.json        # Frontend dependencies
 │       └── vite.config.ts      # Build configuration
-├── mcp_servers/
-│   ├── config/                 # MCP server registry
-│   └── servers/
-│       ├── metasploit/         # Metasploit MCP server (12 tools)
-│       ├── nmap/               # Nmap MCP server (8 tools)
-│       ├── osint/              # OSINT MCP server (61 tools)
-│       └── network/            # Network utilities MCP server (3 tools)
-└── docs/                       # Documentation & thesis
+└── mcp_servers/
+    ├── config/                 # MCP server registry
+    └── servers/
+        ├── metasploit/         # Metasploit MCP server (12 tools)
+        ├── nmap/               # Nmap MCP server (8 tools)
+        ├── osint/              # OSINT MCP server (61 tools)
+        └── network/            # Network utilities MCP server (3 tools)
 ```
 
 ## MCP Servers
@@ -230,6 +229,12 @@ Each MCP server is a standalone process communicating via **STDIO** using the [M
 | **Network** | 3 | Ping, Interface info, ARP scan |
 
 Servers are registered in `mcp_servers/config/system_mcp_servers.json` and connected concurrently at startup.
+
+---
+
+## Thesis
+
+Unburden was developed as my Bachelor's thesis (TFG) in Computer Engineering at the Universidade da Coruña, graded with honours (Matrícula de Honor). The full report, in Spanish, is available here: [Unburden_TFG.pdf](https://ghostvyle.github.io/projects/unburden/assets/Unburden_TFG.pdf)
 
 ---
 
